@@ -32,6 +32,14 @@ This document outlines the planned features and improvements for the API, Client
 - [ ] **Rewrite Code**
   - Description: Rewrite server code to improve performance, scalability, and reliability, using current best practices.
 
+## Documents
+
+- [ ] **Add FAQs and other guide**
+  
+- [ ] **Add Videos on YouTube**
+  
+- [x] **Setup Discord Server**
+
 ## Notes
 
 - Items marked with [ ] are planned or in progress.
