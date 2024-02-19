@@ -11,7 +11,7 @@ This document outlines the planned features and improvements for the API, Client
   - Description: Develop a control panel for managing relay servers, including start, stop, and monitoring functionalities.
 
 - [ ] **Allow Simple way for translations**
-  - Description: Make translations simple for others to implement.
+  - Description: Make translations simple for others to implement, option will be given in the install script.
 
 ## Client
 
