@@ -3,6 +3,7 @@
 - A public IP address.
 - Open TCP ports 80 (HTTP) and 443 (HTTPS) for external access for the API, open ports 21115-21117 TCP and 21116 UDP for the signal servers and relay servers.
 - A Fully Qualified Domain Name (FQDN) pointing to your public IP, e.g., InfiniteRemote.example.com.
+- Ensure you only have ipv4 enabled.
 
 ## Installation Process
 The installation process involves downloading and running the installation script, which automates the setup of the InfiniteRemote service.
