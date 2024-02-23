@@ -13,6 +13,10 @@ This document outlines the planned features and improvements for the API, Client
 - [ ] **Allow Simple way for translations**
   - Description: Make translations simple for others to implement, option will be given in the install script.
 
+- [ ] **Add MFA Options**
+  - Description: Allow API and web access to use MFA.
+
+
 ## Client
 
 - [ ] **Fix Vulnerabilities in Code**
