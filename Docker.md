@@ -14,3 +14,5 @@ docker compose up -d --build
 ```
 
 This will deploy the api on http://<fqdn>:8000/, you'll probably want to instead use a reverse proxy such as nginx to handle ssl.
+
+Huge thanks to https://github.com/Apostolis-Triantafyllou for adding Docker
